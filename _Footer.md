@@ -1,7 +1,7 @@
-<center>Powered By</center>
+Powered By
 
-<center>广东实验中学学生会信息部</center>
+广东实验中学学生会信息部
 
-<center>PASS+ 极光工作室</center>
+PASS+ 极光工作室
 
-<center>Copyright © 2015-2019 SUIT+ All Rights Reserved.</center>
+Copyright © 2015-2019 SUIT+ All Rights Reserved.
