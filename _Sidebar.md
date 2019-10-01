@@ -1,5 +1,5 @@
 ## 0.欢迎
-33   * [目录](https://github.com/suitplus/SSLIVE2019/wiki)
+   * [目录](https://github.com/suitplus/SSLIVE2019/wiki)
 
 ## 1.开发前
    * [学习](https://github.com/suitplus/SSLIVE2019/wiki/0x0001)
